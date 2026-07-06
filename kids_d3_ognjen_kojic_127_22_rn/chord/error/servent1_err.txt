@@ -1,0 +1,3 @@
+16:22:30 - Couldn't send message: [48|1200|1||FOLLOW|1300|4]
+16:22:33 - Couldn't send message: [48|1200|3||ACCEPT|1300|4]
+16:22:35 - Couldn't send message: [48|1200|4||TELL_LIST|1300|4]

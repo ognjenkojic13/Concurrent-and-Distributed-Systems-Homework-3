@@ -1,0 +1,52 @@
+16:22:26 - ChordState initialized with chordLevel = 6
+16:22:26 - SimpleMutex initialized.
+16:22:26 - Starting servent [48|localhost|1200]
+16:22:26 - Pausing for 1000 ms
+16:22:27 - Uploaded file: slika1.jpg
+16:22:27 - Visibility set to PRIVATE.
+16:22:27 - Stored in DHT: Key = 1446909474 | Value = 1200 | Visibility = PRIVATE
+16:22:27 - Pausing for 2000 ms
+16:22:28 - Sending message [48|1200|0||NEW_NODE|1100|28]
+16:22:29 - Got message [28|1100|5||WELCOME|1200|48]
+16:22:29 - RECEIVED: WELCOME from 1100 → 1200 | Content: 
+16:22:29 - Processing WELCOME from port 1100
+16:22:29 - Received DHT values: {}
+16:22:29 - WelcomeMessage received: successor set to port 1100
+16:22:29 - Trying to acquire mutex lock for addNodes...
+16:22:29 - Mutex lock acquired for addNodes.
+16:22:29 - Ignoring self in node list: 1200
+16:22:29 - Adding node: 1100
+16:22:29 - New predecessor: 1100
+16:22:29 - Trying to acquire mutex lock for updateSuccessorTable...
+16:22:29 - Sent follow request to: 1300
+No pending follow requests.
+16:22:29 - Pausing for 3000 ms
+16:22:30 - Sending message [48|1200|1||FOLLOW|1300|4]
+16:22:31 - Waiting for first pong from port 1100, skipping failure detection for now.
+16:22:31 - Sent PING to 1100
+16:22:32 - Sending message [48|1200|2||PING|1100|28]
+16:22:32 - Accepted follow request from: 1300
+16:22:32 - Pausing for 2000 ms
+16:22:33 - Got message [28|1100|6||PONG|1200|48]
+16:22:33 - RECEIVED: PONG from 1100 → 1200 | Content: 
+16:22:33 - Sending message [48|1200|3||ACCEPT|1300|4]
+16:22:34 - Got message [28|1100|7||LEAVE|1200|48]
+16:22:34 - RECEIVED: LEAVE from 1100 → 1200 | Content: 
+16:22:34 - Node at port 1100 is leaving the network.
+16:22:34 - Predecessor set to port null
+16:22:34 - Removing port 1100 from ChordState...
+16:22:34 - Trying to acquire mutex lock for removeNeighbor...
+16:22:34 - Pausing for 2000 ms
+16:22:35 - Sending message [48|1200|4||TELL_LIST|1300|4]
+16:22:36 - Predecessor is null, assuming key 1446909474 is mine.
+File not found in DHT.
+16:22:36 - Pausing for 5000 ms
+16:22:37 - Got message [4|1300|0||NEW_NODE|1200|48]
+16:22:37 - RECEIVED: NEW_NODE from 1300 → 1200 | Content: 
+16:22:37 - Trying to acquire mutex lock for isCollision...
+16:22:41 - Removed from DHT: Key = 1446909474
+16:22:41 - Removed file: slika1.jpg
+File 'slika1.jpg' successfully removed.
+16:22:41 - Pausing for 2000 ms
+16:22:43 - Sending LEAVE...
+16:22:43 - Stopping...

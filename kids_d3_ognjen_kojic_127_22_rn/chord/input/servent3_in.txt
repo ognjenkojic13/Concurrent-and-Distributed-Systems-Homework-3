@@ -1,0 +1,15 @@
+pause 1000
+upload chord/test_slike/slika1.jpg private
+pause 2000
+follow 1500
+pending
+pause 3000
+accept 1500
+pause 2000
+list_files 1500
+pause 2000
+download slika1.jpg
+pause 5000
+remove_file slika1.jpg
+pause 2000
+stop

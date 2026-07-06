@@ -1,0 +1,4 @@
+16:22:47 - Couldn't send message: [24|1400|0||NEW_NODE|1200|48]
+16:22:50 - Couldn't send message: [24|1400|1||FOLLOW|1500|44]
+16:22:53 - Couldn't send message: [24|1400|2||ACCEPT|1500|44]
+16:22:55 - Couldn't send message: [24|1400|3||TELL_LIST|1500|44]

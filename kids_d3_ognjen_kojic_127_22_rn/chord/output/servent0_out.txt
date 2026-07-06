@@ -1,0 +1,53 @@
+16:22:16 - ChordState initialized with chordLevel = 6
+16:22:16 - SimpleMutex initialized.
+16:22:16 - Starting servent [28|localhost|1100]
+16:22:16 - Pausing for 1000 ms
+16:22:16 - First node in Chord system.
+16:22:17 - Uploaded file: slika1.jpg
+16:22:17 - Visibility set to PUBLIC.
+16:22:17 - Stored in DHT: Key = 1446909474 | Value = 1100 | Visibility = PUBLIC
+16:22:17 - Pausing for 2000 ms
+16:22:19 - Sent follow request to: 1200
+No pending follow requests.
+16:22:19 - Pausing for 3000 ms
+16:22:20 - Sending message [28|1100|0||FOLLOW|1200|48]
+16:22:22 - Accepted follow request from: 1200
+16:22:22 - Pausing for 2000 ms
+16:22:24 - Sending message [28|1100|1||ACCEPT|1200|48]
+16:22:24 - Pausing for 2000 ms
+16:22:26 - Sending message [28|1100|2||TELL_LIST|1200|48]
+16:22:26 - Predecessor is null, assuming key 1446909474 is mine.
+16:22:26 - Pausing for 5000 ms
+16:22:27 - Sending message [28|1100|3|1446909474:slika1.jpg|ASK_GET|1100|28]
+16:22:27 - Got message [28|1100|3|1446909474:slika1.jpg|ASK_GET|1100|28]
+16:22:27 - RECEIVED: ASK_GET from 1100 → 1100 | Content: 1446909474:slika1.jpg
+16:22:28 - Got message [48|1200|0||NEW_NODE|1100|28]
+16:22:28 - RECEIVED: NEW_NODE from 1200 → 1100 | Content: 
+16:22:28 - Trying to acquire mutex lock for isCollision...
+16:22:28 - Mutex lock acquired for isCollision.
+16:22:28 - Mutex lock released for isCollision.
+16:22:28 - Trying to acquire mutex lock for getAllNodeInfo...
+16:22:28 - Mutex lock acquired for getAllNodeInfo.
+16:22:28 - Mutex lock released for getAllNodeInfo.
+16:22:28 - Node 1200 is my new predecessor.
+16:22:28 - Predecessor set to port 1200
+16:22:28 - Value map updated with 1 entries.
+16:22:28 - Sending WELCOME to 1200 with keys: []
+16:22:28 - Sending message [28|1100|4|1446909474:slika1.jpg|TELL_GET|1100|28]
+16:22:28 - Got message [28|1100|4|1446909474:slika1.jpg|TELL_GET|1100|28]
+16:22:28 - RECEIVED: TELL_GET from 1100 → 1100 | Content: 1446909474:slika1.jpg
+16:22:28 - File saved locally: /Users/ognjenkojic/Desktop/KiDS-vezbe9/working_root_1100/slika1.jpg
+16:22:28 - File downloaded and stored locally: slika1.jpg
+16:22:29 - Sending message [28|1100|5||WELCOME|1200|48]
+16:22:31 - Removed from DHT: Key = 1446909474
+16:22:31 - Removed file: slika1.jpg
+File 'slika1.jpg' successfully removed.
+16:22:31 - Pausing for 2000 ms
+16:22:32 - Got message [48|1200|2||PING|1100|28]
+16:22:32 - RECEIVED: PING from 1200 → 1100 | Content: 
+16:22:32 - PING received from 1200
+16:22:32 - PONG sent to 1200
+16:22:33 - Sending message [28|1100|6||PONG|1200|48]
+16:22:33 - Sending LEAVE...
+16:22:33 - Stopping...
+16:22:34 - Sending message [28|1100|7||LEAVE|1200|48]
